@@ -1,0 +1,20 @@
+{
+  "name": "playwright-test-framework",
+  "version": "1.0.0",
+  "description": "End-to-end UI test framework with Playwright, TypeScript and the Page Object Model",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "Venkata Sai Sruthi Chebrolu",
+  "license": "MIT",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
