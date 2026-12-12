@@ -60,3 +60,7 @@ Coming from Selenium with Java and TestNG, the main changes are:
 ## License
 
 MIT
+
+## Author
+
+Venkata Sai Sruthi Chebrolu · [Portfolio](https://sruthichebrolu.github.io) · [LinkedIn](https://www.linkedin.com/in/venkata10)
